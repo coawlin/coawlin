@@ -1,16 +1,16 @@
-<h2> Hey there! I'm Coaw Lin.</h2>
+# Hi, I'm Coaw Lin 👋
 
-<a href="https://coawlin.dev"><img alt="Website" src="https://img.shields.io/badge/Website-coawlin.dev-blue?style=flat-square&logo=google-chrome"></a>
-<a href="https://www.linkedin.com/in/coawlin/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Coaw%20Lin-blue?style=flat-square&logo=linkedin"></a>
-<a href="mailto:coawlin@hotmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-coawlin@hotmail.com-blue?style=flat-square&logo=microsoftoutlook"></a>
+**Full-stack and applied AI engineer** in Singapore. I build LLM features into real business workflows, working directly with the people who use them.
 
-<h3> 👨🏻‍💻 &nbsp;About Me </h3>
+[Website](https://coawlin.dev) · [LinkedIn](https://www.linkedin.com/in/coawlin/)
 
-- 💼 &nbsp; Working as a Software Engineer (Contractor) at Apple 
-- 🌱 &nbsp; Learning more about Cloud Architecture and Systems Design.
-- 🤔 &nbsp; Diving deep into frontend web development.
-- ✍️ &nbsp; Looking into data structure & algorithm.
+### What I've done
+- **JPMorganChase** (now): Lead Software Engineer, working on software for global data center operations
+- **Apple** (contract): shipped an LLM assistant with tool calling, validation and human confirmation
+- **Keysight**: led a multi-tenant notification service on Kubernetes and the UI for a data analytics product
 
-<h3 align="left">🛠 Languages & Tools</h3>
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://d3js.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/d3js/d3js-original.svg" alt="d3js" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://jasmine.github.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jasmine/jasmine-icon.svg" alt="jasmine" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+### What I'm building
+- 🚧 **coawlin.dev AI chat**: a self-hosted assistant that answers questions about my work, using a local model with cloud fallback
 
+### Tools I use most
+TypeScript · Python · React · Angular · Node.js · NestJS · PostgreSQL · Docker · Kubernetes · AWS
